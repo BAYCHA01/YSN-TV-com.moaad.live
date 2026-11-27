@@ -282,19 +282,19 @@
       "enabled": true,
       "ready": true,
       "managed_by": "levelplay",
-      "app_id": "",
-      "banner_id": "",
-      "interstitial_id": "",
-      "rewarded_id": ""
+      "app_id": "6b09db0d229af34ec54078e5",
+      "banner_id": "BANNER-6285782",
+      "interstitial_id": "DEFAULT-5306289",
+      "rewarded_id": "REWARDED-7908653"
     },
     "unity_ads": {
       "enabled": true,
       "ready": true,
       "managed_by": "levelplay",
-      "game_id_android": "6155984",
-      "banner_id": "Banner_Android",
-      "interstitial_id": "Interstitial_Android",
-      "rewarded_id": "Rewarded_Android"
+      "game_id_android": "800457822",
+      "banner_id": "BP_Banner_Android",
+      "interstitial_id": "BP_Interstitial_Android",
+      "rewarded_id": "BP_Rewarded_Android"
     },
     "placements": {
       "banner": {
