@@ -217,13 +217,13 @@
     },
     "ironsource": {
       "enabled": true,
-      "app_key": "27a27131d",
+      "app_key": "29f88d055",
       "banner_enabled": true,
       "interstitial_enabled": true,
       "rewarded_enabled": false,
-      "banner_ad_unit_id": "xez076xjj7pyzlek",
-      "interstitial_ad_unit_id": "17xhrw3tdj7txq6d",
-      "rewarded_ad_unit_id": "bwyvuijrhbfq11a7"
+      "banner_ad_unit_id": "l925q3lu4zqqdxok",
+      "interstitial_ad_unit_id": "6fldt2d3jw98vz2c",
+      "rewarded_ad_unit_id": "6sqyzg6vfil3zbwl"
     },
     "meta": {
       "enabled": true,
@@ -234,13 +234,13 @@
     },
     "levelplay": {
       "enabled": true,
-      "app_key": "27a27131d",
+      "app_key": "29f88d055",
       "banner_enabled": true,
       "interstitial_enabled": true,
       "rewarded_enabled": false,
-      "banner_ad_unit_id": "xez076xjj7pyzlek",
-      "interstitial_ad_unit_id": "17xhrw3tdj7txq6d",
-      "rewarded_ad_unit_id": "bwyvuijrhbfq11a7",
+      "banner_ad_unit_id": "l925q3lu4zqqdxok",
+      "interstitial_ad_unit_id": "6fldt2d3jw98vz2c",
+      "rewarded_ad_unit_id": "6sqyzg6vfil3zbwl",
       "mediated_networks": {
         "admob": {
           "enabled": true,
