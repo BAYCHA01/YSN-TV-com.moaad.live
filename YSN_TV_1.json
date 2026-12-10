@@ -198,7 +198,7 @@
   "ads_config": {
     "enabled": true,
     "default_network": "admob",
-    "fallback_network": "admob",
+    "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
       "app_id": "ca-app-pub-2939834101765879~2749796039",
